@@ -1,0 +1,51 @@
+name: Correction
+description: Something in a rule, case or step is wrong, out of date or unclear.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Everything here is public: leave out real tenants, clients and deals.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - Draws and cost to complete
+        - Federal money timing
+        - Relocation
+        - Compliance files
+        - Form 8609 package
+        - Construction wages
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: rule
+    attributes:
+      label: Rule or case number
+      placeholder: R16, FMT-13, Case 5
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source, or how it works in practice
+      description: A link and paragraph, or say it is practice and name the state or program.
+  - type: input
+    id: credit
+    attributes:
+      label: Your role and how to credit you (optional)
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: This has no private tenant, client or deal information.
+          required: true

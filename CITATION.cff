@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these details."
+title: "Housing skills"
+abstract: "Plain-text skills on affordable housing rules in the United States, with linked sources and worked cases."
+type: dataset
+authors:
+  - family-names: "Fields"
+    given-names: "Leon"
+    email: "leonfields@makeseleven.com"
+version: "0.1.0"
+license: MIT
+keywords:
+  - affordable housing
+  - LIHTC
+  - HUD
+  - agent skills
